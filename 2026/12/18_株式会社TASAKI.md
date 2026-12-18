@@ -2,7 +2,7 @@
 - 【重要】不正アクセスによる情報漏えいに関するお知らせとお詫び
 - 2026年12月18日
 - 株式会社TASAKI
-- https://www.tasaki.co.jp/security-incident-202612?srsltid=AY6E960GrkLGNpJYnbSYDgJPxH80x7q9S-rIl6gH3URu5ZuTCeSolzPr
+- https://www.tasaki.co.jp/security-incident-202612
 
 # 事案ID
 - 2026-12-18-株式会社TASAKI
