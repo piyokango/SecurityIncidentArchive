@@ -2,7 +2,7 @@
 - 当社システムへの不正ログインによる個人情報漏えいの可能性について（第一報）
 - 2026年12月18日
 - 株式会社クロコス（HAN.d）
-- https://hand-webshop.com/shop/information/20261218?srsltid=AY6E963HmM7BHvM3J3IotvvHwCJpETYm224lxDkVUAnSRhQILkHk_atO
+- https://hand-webshop.com/shop/information/20261218
 
 # 事案ID
 - 2026-12-18-株式会社クロコス（HAN.d）
